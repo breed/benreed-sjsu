@@ -12,6 +12,9 @@ we won the region this year! **TEA Time** took **1st place** out of 50 division 
 
 team trainers: Eliot Hall, Aarya Chamkeri, Noah Ruderman, Curtis Zhang, Amarjargal Ayurzana (Akiko)
 
+coach: Ben Reed
+ghost coach: Christian Lim
+
 ## division 1 teams
 
 ### ![team photo](tea-time.jpeg){: .team-photo}<br>1st/50 TEA Time (regional champions!)
