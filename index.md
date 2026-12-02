@@ -39,10 +39,12 @@ you can also watch [some videos that i have found interesting in terms of operat
 
 ### office hours
 
-office hours of fall 2026 (starting 2026-08-19):
+final office hours of fall 2026:
 
-* monday: 3-4:30PM
-* thursday: 10:30-12AM
+* dec 3, thursday: 10:30AM-12
+* dec 7, monday: 3-4:30PM
+* dec 15, tuesday: 3-4PM
+* dec 16, wednesday: 10:30AM-12
 
 ### class hours
 
