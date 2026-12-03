@@ -14,7 +14,7 @@ team trainers: Eliot Hall, Aarya Chamkeri, Noah Ruderman, Curtis Zhang, Amarjarg
 
 coach: Ben Reed
 
-ghost coach: Christian Lim
+ghost coach: [Christian Lim](https://www.linkedin.com/in/yongwhan)
 
 ## division 1 teams
 
